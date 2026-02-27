@@ -1,0 +1,203 @@
+
+
+html {
+  font-family: Helvetica, sans-serif;
+  font-size: 16px;
+  
+ 
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 5.3125rem;
+  background-color: black;
+  border-bottom: 1px solid seashell;
+  z-index: 10;
+}
+
+body {
+    font-family: Helvetica, sans-serif, sans-serif;
+    line-height: 1;
+    color: seashell;
+    background-color: black;
+    opacity: .9;
+    
+}
+
+h4{
+    color: seashell;
+    font-size: 22px;
+    font-family: Helvetica, sans-serif;
+    margin-top: 0;
+}
+
+h3 {
+    color: seashell;
+    font-size: 22px;
+    font-family: Helvetica, sans-serif;
+  
+}
+
+.logo {
+    font-family: "Lucida Handwriting", "Apple Chancery", cursive;
+    font-size: 30px;
+    margin-right: 1.875rem;
+    margin-left: 0;
+    flex: 1;
+    text-decoration: none;
+    color: seashell;
+    opacity: 0.9;
+
+}
+
+.banner {
+    
+  height: 69px;
+  
+  display: flex;
+  align-items: center;
+  margin: 0 30px;
+    
+    
+}
+
+
+.nav ul
+{
+  display: flex;
+  list-style-type: none;
+  
+   
+}
+
+.nav li {
+
+
+  padding-left: 3.5rem;
+  text-decoration: underline;
+
+}
+
+.nav li a {
+  color: seashell;
+  opacity: 0.9;
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+}
+
+.mission {
+  min-height: 100vh;
+  display: flex;
+  background-image: url("img-mission-background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.mission-text {
+  width: 100%;
+  height: 150px;
+  text-align: center;
+  color: seashell;
+  background-color: black;
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+
+}
+
+.featuredtea {
+  margin: 0 auto;
+  text-align: center;
+  color: seashell;
+  background-color: black;
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+
+}
+
+.image-set {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.image-container img {
+  height: 200px;
+  width: 300px;
+  margin: 10px 10px;
+
+}
+
+.locations {
+
+  height: 650px;
+  width: auto;
+  
+  
+  background-image: url("img-locations-background.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+
+  
+}
+
+.location-text {
+
+  width: 100%;
+  height: 70px;
+  margin-top: 20px;
+  padding-top: 30px;
+  text-align: center;
+  color: seashell;
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+
+}
+
+.text-box-set {
+
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+   
+
+}
+
+.text-box {
+    height: 300px;
+    width: 300px;
+    color: seashell;
+    background-color: black;
+    text-align: center;
+    
+}
+
+
+.contact-info {
+  height: 200px;
+  margin: 0 auto;
+  text-align: center;
+  color: seashell;
+  background-color: black;
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+
+}
+
+.copyright {
+    text-align: left;
+    padding-left: 30px;
+}
